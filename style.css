@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 36rem;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.4;
+  color: #222;
+  background: #fafafa;
+}
+
+header { text-align: center; margin-bottom: 1rem; }
+h1 { font-size: 1.4rem; margin: 0.25rem 0; }
+#week { margin: 0 0 0.75rem; color: #666; font-size: 0.9rem; }
+
+nav { display: flex; gap: 0.5rem; justify-content: center; }
+button {
+  flex: 1;
+  max-width: 9rem;
+  padding: 0.7rem 0.5rem;
+  font: inherit;
+  border: 1px solid #2e6fb7;
+  border-radius: 6px;
+  background: #fff;
+  color: #2e6fb7;
+  cursor: pointer;
+}
+button:active { background: #2e6fb7; color: #fff; }
+#today { background: #2e6fb7; color: #fff; }
+
+section {
+  background: #fff;
+  border-left: 4px solid #6aa84f;
+  border-radius: 4px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.6rem;
+}
+h2 {
+  margin: 0 0 0.2rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #4a7d36;
+}
+ul { margin: 0; padding: 0; list-style: none; }
+li + li { margin-top: 0.2rem; }
+
+.empty { text-align: center; color: #666; }
+footer { text-align: center; color: #888; font-size: 0.8rem; margin-top: 1rem; }
+
+@media (prefers-color-scheme: dark) {
+  body { background: #161616; color: #ddd; }
+  section, button { background: #222; }
+  #week, footer, .empty { color: #999; }
+  h2 { color: #8cc56f; }
+}
